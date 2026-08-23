@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Krishna & Kanhaiya!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4d0000, #990000, #1a0000);
+            background-size: 400% 400%;
+            animation: gradientBG 14s ease infinite;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            color: #ffffff;
+            padding: 20px;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            text-align: center;
+            z-index: 10;
+            max-width: 800px;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 40px 30px;
+            border-radius: 24px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* Cake Image Styling */
+        .cake-container {
+            margin-bottom: 20px;
+            animation: fadeInCake 1s ease 0.3s forwards;
+            opacity: 0;
+        }
+
+        .cake-container img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #ffeb3b;
+            box-shadow: 0 0 30px rgba(255, 235, 59, 0.8);
+        }
+
+        @keyframes fadeInCake {
+            to { opacity: 1; transform: scale(1); }
+            from { opacity: 0; transform: scale(0.7); }
+        }
+
+        /* Animated Title Container */
+        .birthday-text {
+            font-size: 2.5rem;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        /* Har ek word ek-ek karke aayega */
+        .word {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.6s forwards;
+            color: #ffeb3b;
+            text-shadow: 0 0 15px rgba(255, 235, 59, 0.6);
+        }
+
+        .word:nth-child(1) { animation-delay: 0.5s; }
+        .word:nth-child(2) { animation-delay: 1.0s; }
+        .word:nth-child(3) { animation-delay: 1.5s; color: #ffffff; text-shadow: 0 0 15px rgba(255, 255, 255, 0.8); }
+        .word:nth-child(4) { animation-delay: 2.0s; color: #ffffff; text-shadow: 0 0 15px rgba(255, 255, 255, 0.8); }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Natural Medium English Essay */
+        .essay-message {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #fcebeb;
+            text-align: justify;
+            margin-top: 15px;
+            padding: 0 10px;
+        }
+
+        .essay-message p {
+            margin-bottom: 12px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s forwards;
+        }
+
+        .essay-message p:nth-child(1) { animation-delay: 2.7s; }
+        .essay-message p:nth-child(2) { animation-delay: 3.5s; }
+        .essay-message p:nth-child(3) { animation-delay: 4.3s; }
+
+        .signature {
+            margin-top: 20px;
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: #ffeb3b;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s 5.0s forwards;
+            text-align: right;
+            text-shadow: 0 0 10px rgba(255, 235, 59, 0.5);
+        }
+
+        /* Made By Keshav Watermark */
+        .made-by {
+            position: absolute;
+            bottom: 20px;
+            right: 25px;
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.6);
+            letter-spacing: 1px;
+            z-index: 20;
+            font-weight: 600;
+        }
+
+        /* Floating Balloons & Hearts Effect (Niche se upar) */
+        .floating-item {
+            position: absolute;
+            bottom: -50px;
+            animation: floatUp linear infinite;
+            z-index: 1;
+            opacity: 0.7;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) scale(0.8) rotate(0deg);
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-110vh) scale(1.2) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Rain Effect */
+        .rain-drop {
+            position: absolute;
+            top: -20px;
+            width: 2px;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            animation: fallRain linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes fallRain {
+            0% {
+                transform: translateY(0);
+            }
+            100% {
+                transform: translateY(105vh);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Professional Cake Image -->
+        <div class="cake-container">
+            <img src="http://googleusercontent.com/image_collection/image_retrieval/14419097958200370639_0" alt="Birthday Cake">
+        </div>
+
+        <!-- Word by Word Heading -->
+        <div class="birthday-text">
+            <span class="word">HAPPY</span>
+            <span class="word">BIRTHDAY</span>
+            <span class="word">KRISHNA</span>
+            <span class="word">&amp; KANHAIYA!</span>
+        </div>
+
+        <!-- Natural Medium English Essay -->
+        <div class="essay-message">
+            <p>
+                Wishing you a very happy birthday! <em>Janmdin ki dher saari shubhkaamnayein!</em> I hope this year brings lots of happiness, great health, and success into your life. You always work hard, and I truly pray that you get everything you deserve.
+            </p>
+            <p>
+                Life has ups and downs, but you always handle everything so well. Just keep staying focused on your goals and never give up. <em>Hamesha aage badhte raho.</em> Your dedication and efforts will definitely make all your big dreams come true one day.
+            </p>
+            <p>
+                Have an amazing day today, enjoy to the fullest, and keep shining bright! 🌟🚀
+            </p>
+        </div>
+
+        <div class="signature">
+            - Best Wishes & Success Always! 🎉
+        </div>
+    </div>
+
+    <!-- Made By Keshav Watermark -->
+    <div class="made-by">
+        Made By Keshav
+    </div>
+
+    <script>
+        // Generating floating balloons and hearts from bottom to top
+        function createFloatingItems() {
+            const container = document.body;
+            const symbols = ['🎈', '❤️', '💖', '🎈'];
+            
+            for (let i = 0; i < 25; i++) {
+                const item = document.createElement('div');
+                item.classList.add('floating-item');
+                item.innerHTML = symbols[Math.floor(Math.random() * symbols.length)];
+                
+                item.style.left = Math.random() * 100 + 'vw';
+                item.style.fontSize = (Math.random() * 15 + 15) + 'px';
+                item.style.animationDuration = (Math.random() * 4 + 4) + 's';
+                item.style.animationDelay = (Math.random() * 5) + 's';
+                
+                container.appendChild(item);
+            }
+        }
+
+        // Generating Rain Effect
+        function createRain() {
+            const container = document.body;
+            for (let i = 0; i < 35; i++) {
+                const drop = document.createElement('div');
+                drop.classList.add('rain-drop');
+                
+                drop.style.left = Math.random() * 100 + 'vw';
+                drop.style.animationDuration = (Math.random() * 1 + 0.8) + 's';
+                drop.style.animationDelay = (Math.random() * 3) + 's';
+                
+                container.appendChild(drop);
+            }
+        }
+
+        createFloatingItems();
+        createRain();
+    </script>
+
+</body>
+</html>
